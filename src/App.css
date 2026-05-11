@@ -1,0 +1,109 @@
+.container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  max-width: 900px;
+  margin: 0 auto;
+}
+ 
+.formRow {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+ 
+.searchRow {
+  margin-bottom: 15px;
+}
+ 
+.searchRow input {
+  width: 300px;
+}
+ 
+input,
+select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+  height: 40px;
+  box-sizing: border-box;
+}
+ 
+input {
+  width: 200px;
+}
+ 
+select {
+  width: 150px;
+}
+ 
+button {
+  height: 40px;
+  padding: 0 15px;
+  border: none;
+  background: #4caf50;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+ 
+button:hover {
+  background: #45a049;
+}
+ 
+.total {
+  font-size: 18px;
+  margin-bottom: 15px;
+  padding: 10px;
+  background: #f0f0f0;
+  border-radius: 5px;
+}
+ 
+ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 30px;
+}
+ 
+.expenseItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  margin: 6px 0;
+  background: #fafafa;
+  border: 1px solid #e0e0e0;
+  border-radius: 5px;
+}
+ 
+.deleteBtn {
+  background: #e53935;
+  height: 32px;
+  padding: 0 12px;
+  font-size: 13px;
+}
+ 
+.deleteBtn:hover {
+  background: #c62828;
+}
+ 
+.charts {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+ 
+.chart {
+  flex: 1;
+  min-width: 300px;
+  max-width: 400px;
+}
+ 
+.chart h3 {
+  text-align: center;
+  margin-bottom: 10px;
+}
